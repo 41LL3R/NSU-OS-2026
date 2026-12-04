@@ -1,0 +1,1 @@
+/home/egor/code/c/lab1.c
