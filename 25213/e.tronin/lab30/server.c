@@ -19,6 +19,8 @@ int main() {
     un.sun_family = AF_UNIX;
     strncpy(un.sun_path, sock_name, sizeof(un.sun_path) - 1);
 
+    unlink(sock_name);
+
     if (bind(sock, (struct sockaddr *)&un, sizeof(un)) == -1) {
         perror("bind");
         exit(1);
